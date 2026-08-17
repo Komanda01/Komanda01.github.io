@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komanda Otchere-Jan — Front-End Web Developer</title>
+  <meta name="description" content="Komanda Otchere-Jan is a front-end web developer based in Toronto, building fast, accessible websites with HTML, CSS and JavaScript.">
+  <meta name="author" content="Komanda Otchere-Jan">
+
+  <!-- Open Graph: controls how the link looks when shared on LinkedIn / Slack -->
+  <meta property="og:title" content="Komanda Otchere-Jan — Front-End Web Developer">
+  <meta property="og:description" content="Front-end web developer in Toronto building fast, accessible websites with HTML, CSS and JavaScript.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Keyboard users can jump straight to the content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        Komanda Otchere-Jan<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <p class="eyebrow">Front-End Web Developer &middot; Toronto, Canada</p>
+
+        <h1 class="hero-title">
+          Hi, I&rsquo;m Komanda. I build websites that are
+          <span class="highlight">fast, clear and easy to use.</span>
+        </h1>
+
+        <p class="hero-text">
+          I write HTML, CSS and JavaScript by hand &mdash; no page builders, no bloat.
+          I work with restaurants, hotels, short-stay rentals and personal-brand clients
+          who need a site that loads quickly, reads well on a phone, and gets people
+          to book, call or follow.
+        </p>
+
+        <div class="hero-actions">
+          <!-- The main call-to-action: opens the live site Komanda built -->
+          <a class="btn btn-primary"
+             href="https://komanda01.github.io/Travel-journals/"
+             target="_blank"
+             rel="noopener noreferrer">
+            View a live site I built
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <a class="btn btn-secondary" href="assets/Komanda_Otchere-Jan_Resume.pdf" download>Download resume</a>
+          </a>
+
+          <a class="btn btn-secondary" href="#projects">See all projects</a>
+        </div>
+
+        <ul class="hero-meta">
+          <li>
+            <a href="mailto:kotcherejan@gmail.com">kotcherejan@gmail.com</a>
+          </li>
+          <li>
+            <a href="https://github.com/Komanda01" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/komanda-otchere-jan-73164a31a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">01 &mdash; About</p>
+        <h2 class="section-title">A little about me</h2>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I graduated from the <strong>Software Engineering Technician</strong> program at
+              Centennial College and have been working in software since. Front-end is
+              where I spend my time: turning a design or a rough idea into a real,
+              working page that behaves properly on every screen size.
+            </p>
+            <p>
+              I build sites for businesses &mdash; restaurants, hotels, Airbnbs and other
+              small companies &mdash; as well as personal sites for travel bloggers, models,
+              athletes and other people who need a strong online presence. Every one of
+              them is built on the same foundation: semantic HTML, hand-written CSS, and
+              JavaScript that only does what it needs to do.
+            </p>
+            <p>
+              My current role also involves testing, which has made me a more careful
+              developer. I check my work across browsers and screen sizes before I call
+              it finished, and I care about the things users notice but rarely mention:
+              load time, keyboard access, readable contrast, and a layout that doesn&rsquo;t
+              break at awkward widths.
+            </p>
+          </div>
+
+          <aside class="about-card">
+            <h3 class="about-card-title">Quick facts</h3>
+            <dl class="fact-list">
+              <div class="fact">
+                <dt>Based in</dt>
+                <dd>Toronto, Canada</dd>
+              </div>
+              <div class="fact">
+                <dt>Education</dt>
+                <dd>Centennial College</dd>
+              </div>
+              <div class="fact">
+                <dt>Focus</dt>
+                <dd>Front-end web development</dd>
+              </div>
+              <div class="fact">
+                <dt>Open to</dt>
+                <dd>Full-time, contract, freelance and remote work</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-label">02 &mdash; Skills</p>
+        <h2 class="section-title">What I work with</h2>
+        <p class="section-intro">
+          I keep my toolkit small on purpose. These are the things I actually use,
+          not a list of everything I&rsquo;ve read about.
+        </p>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3 class="skill-title">HTML</h3>
+            <p class="skill-desc">
+              Semantic, accessible markup. Proper heading order, real landmarks,
+              labelled forms, and alt text that means something.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">CSS</h3>
+            <p class="skill-desc">
+              Flexbox and Grid layouts, custom properties, responsive design with
+              relative units, and transitions that stay subtle.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">JavaScript</h3>
+            <p class="skill-desc">
+              Vanilla ES6+. DOM manipulation, event handling, form validation, and
+              modern browser APIs like IntersectionObserver.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">Git &amp; GitHub</h3>
+            <p class="skill-desc">
+              Version control day to day &mdash; branching, commits, pull requests, and
+              deploying static sites with GitHub Pages.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">Figma</h3>
+            <p class="skill-desc">
+              Reading designs and translating them into pixel-accurate,
+              responsive pages that hold up outside the artboard.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-title">Testing</h3>
+            <p class="skill-desc">
+              Manual and cross-browser testing, writing clear bug reports, and
+              catching layout problems before they reach a user.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-label">03 &mdash; Experience</p>
+        <h2 class="section-title">Where I&rsquo;ve worked</h2>
+
+        <ol class="timeline">
+          <!--
+            EDIT ME: Replace the three bullets below with your real
+            day-to-day work at TaskClan. Be specific where you can —
+            "tested X feature" beats "worked on features".
+          -->
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">February 2025 &mdash; Present</p>
+              <h3 class="timeline-role">Software Engineer / Tester</h3>
+              <p class="timeline-company">TaskClan</p>
+              <ul class="timeline-list">
+                <li>Build and maintain front-end features using HTML, CSS and JavaScript.</li>
+                <li>Checked pages for keyboard navigation, focus order and colour contrast, and flagged missing labels and alt text.</li>
+                <li> Wrote and maintained various test cases covering the login, signup and logout process.</li>
+                <li>Test releases across browsers and devices, and document defects clearly for the team.</li>
+                <li>Work with Git for version control and collaborate on changes through pull requests.</li>
+                <li>Collaborate within the Software Development Life Cycle (SDLC) and Agile methodologies to ensure product functionality and quality.</li>
+                <li>Authored a comprehensive technical guideline for utilizing emulators on Windows PCs, streamlining the setup process for the development team.</li>
+                <li>Contributed to enhancing English-to-Spanish translation accuracy within the core application</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Graduate</p>
+              <h3 class="timeline-role">Software Engineering Technician</h3>
+              <p class="timeline-company">Centennial College &middot; Toronto</p>
+              <ul class="timeline-list">
+                <li>Studied programming fundamentals, web development and software testing.</li>
+                <li>Built coursework projects front to back, from markup through to deployment.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <p class="section-label">04 &mdash; Projects</p>
+        <h2 class="section-title">Things I&rsquo;ve built</h2>
+        <p class="section-intro">
+          Every project here is live and the code is public. Click through and
+          poke around &mdash; that&rsquo;s the point.
+        </p>
+
+        <div class="projects-grid">
+          <img src="assets/travel-journal.png"
+        alt="Homepage of the Travel Journal site showing country flags" width="800" height="500">
+          <!-- FEATURED PROJECT -->
+          <article class="project-card project-featured">
+            <div class="project-badge">Featured</div>
+
+            <h3 class="project-title">Komanda&rsquo;s Travel Journal</h3>
+
+            <p class="project-desc">
+              A multi-page travel site collecting the photos, videos and stories from
+              the countries I&rsquo;ve visited so far &mdash; Ghana, the United States, the UAE,
+              Colombia and El Salvador. The homepage acts as a hub, with each finished
+              country opening into its own full journal. Built entirely by hand and
+              deployed on GitHub Pages.
+            </p>
+
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub Pages</li>
+            </ul>
+
+            <div class="project-links">
+              <a class="btn btn-primary"
+                 href="https://komanda01.github.io/Travel-journals/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Visit live site
+                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a class="btn btn-ghost"
+                 href="https://github.com/Komanda01/Travel-journals"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                View code
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-footer">
+          More on my
+          <a href="https://github.com/Komanda01" target="_blank" rel="noopener noreferrer">GitHub profile</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-label">05 &mdash; Contact</p>
+        <h2 class="section-title">Let&rsquo;s work together</h2>
+        <p class="section-intro">
+          I&rsquo;m open to front-end roles and freelance builds. Send me a note and
+          I&rsquo;ll get back to you.
+        </p>
+
+        <div class="contact-grid">
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xoeakzed" method="POST">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <p class="error" id="message-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary btn-full" type="submit">Send message</button>
+
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+
+          <aside class="contact-side">
+            <h3 class="contact-side-title">Or reach me directly</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:kotcherejan@gmail.com">kotcherejan@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Komanda01" target="_blank" rel="noopener noreferrer">github.com/Komanda01</a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/komanda-otchere-jan-73164a31a/" target="_blank" rel="noopener noreferrer">Komanda Otchere-Jan</a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>Toronto, Canada</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Komanda Otchere-Jan</p>
+      <p class="footer-note">Built by hand with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
